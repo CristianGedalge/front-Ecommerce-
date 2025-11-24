@@ -29,9 +29,9 @@ export const sections: Section[] = [
       { label: "Bitácora", to: "/admin/bitacora" },
       { label: "Lista de Usuarios", to: "/admin/listausuario" },
       { label: "Registrar Empleado", to: "/admin/registrar-empleado" },
-      { label: "dashboard", to: "/admin/dashboard" },
+     /* { label: "dashboard", to: "/admin/dashboard" },*/
 
-      { label: "Registrar empleados", to: "/admin/registrar-empleado" },
+     /* { label: "Registrar empleados", to: "/admin/registrar-empleado" },*/
 
     ],
   },
@@ -60,8 +60,10 @@ export const sections: Section[] = [
     title: "Caracteristicas",
     items: [
       { label: "Backup", to: "/admin/backup" },
-     { label: "Privilegio", to: "/admin/privilegio" },
-          { label: "Reportes", to: "/admin/reporte" },
+      { label: "Privilegio", to: "/admin/privilegio" },
+      { label: "Reportes", to: "/admin/reporte" },
+      { label: "Reportes con Filtros", to: "/admin/reporte/filtros" },
+
 
 
     ],

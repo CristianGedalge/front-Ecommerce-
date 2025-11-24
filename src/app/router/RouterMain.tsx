@@ -37,6 +37,9 @@ import { RolesPage } from "../../features/admin/pages/RolesPage";
 import { DescuentoPage } from "../../features/admin/pages/DecuentoPage";
 import { ReportesIA } from "../../features/admin/pages/ReportesIA";
 import { Dashboard } from "../../features/admin/pages/Dashboard";
+import ReportesFiltros from "../../features/admin/pages/ReportesFiltros";
+import EcommerceReports from "../../features/admin/pages/Reportes";
+
 
 export const Router = () => {
   return (
@@ -188,10 +191,19 @@ export const Router = () => {
           />
           {/* descuentos */}
           <Route path="descuento" element={<DescuentoPage />} />
-{/* descuentos */}
+
+
+           {/* reportes */}
           <Route path="reporte" element={<ReportesIA />} />
+          <Route path="reporte/filtros" element={<ReportesFiltros />} />
+          <Route path="reporte/filtros2" element={<EcommerceReports />} />
+
           {/* 💾 Backup (sin permisos adicionales) */}
           <Route path="backup" element={<Backup />} />
+
+
+
+
         </Route>
       </Routes>
     </BrowserRouter>

@@ -24,6 +24,7 @@ export type OrderAdmin = {
   total: number;
   status: string;
   date: string;
+  createdAt:string;
   usuario: UsuarioInfo;
   orderProducts: OrderProduct[];
 };
@@ -36,6 +37,6 @@ export const getAllOrders = async (): Promise<OrderAdmin[]> => {
     headers: { Authorization: `Bearer ${token}` },
   });
 
-  console.log("📦 Órdenes de todos los usuarios:", data);
+  console.log("📦 Órdenes de todos los usuarios: - orderApiAdmin.ts:40", data);
   return data;
 };
