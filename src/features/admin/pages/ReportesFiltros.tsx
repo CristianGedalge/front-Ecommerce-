@@ -54,13 +54,13 @@ export default function ReportesFiltros() {
 
   // ──────────── Cargar datos base ────────────
   useEffect(() => {
-    axios.get("http://localhost:4000/api/v1/category")
+    axios.get("https://backen-shopealo-production.up.railway.app/api/v1/category")
       .then(res => setCategorias(res.data));
 
-    axios.get("http://localhost:4000/api/v1/product")
+    axios.get("https://backen-shopealo-production.up.railway.app/api/v1/product")
       .then(res => setProductos(res.data));
 
-    axios.get("http://localhost:4000/api/v1/usuario")
+    axios.get("https://backen-shopealo-production.up.railway.app/api/v1/usuario")
       .then(res => setClientes(res.data));
   }, []);
 
@@ -80,7 +80,7 @@ export default function ReportesFiltros() {
       if (estado) params.append("estado", estado);
 
       const res = await axios.get(
-        "http://localhost:4000/api/v1/reportes/filtros",
+        "https://backen-shopealo-production.up.railway.app/api/v1/reportes/filtros",
         { params }
       );
 

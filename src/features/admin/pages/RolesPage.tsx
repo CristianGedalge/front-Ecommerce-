@@ -20,7 +20,7 @@ export const RolesPage: React.FC = () => {
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
 
-  const BACKEND_BASE = "http://localhost:4000";
+  const BACKEND_BASE = "https://backen-shopealo-production.up.railway.app";
 
   // 🔹 Listar todos los roles
   const fetchRoles = async () => {

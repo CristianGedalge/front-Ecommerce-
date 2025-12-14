@@ -1,6 +1,8 @@
+export const BACKEND_BASE = import.meta.env.VITE_API_URL;
+
 export const getBitacoraLogs = async (password: string) => {
   const response = await fetch(
-    `https://backend-ecommerce-production-0ef1.up.railway.app/api/v1/bitacora?password=${password}`,
+    `${BACKEND_BASE}/api/v1/bitacora?password=${encodeURIComponent(password)}`,
     { method: "GET" }
   );
 
